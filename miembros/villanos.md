@@ -6,6 +6,7 @@
 5. Joker
 6. Harley Queen
 7. Brainiac
+8. Cerebrin 
 
 ## Notas
 Esto es un archivo de ejemplo 
