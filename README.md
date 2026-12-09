@@ -69,3 +69,6 @@ _Este repositorio es propiedad de la Legión del Mal. Acceso no autorizado será
 
 ## Nota: 
 Proyecto ultra secreto
+##Contacto
+
+telefono:1232131
