@@ -1,7 +1,8 @@
-## Congelar metropólis
+## Congelar Metrópolis
 
-El objetivo es conjelar la mega ciudad de metrpolis por medio del control cerebral 
+El objetivo es congelar la megaciudad de Metrópolis por medio del control cerebral.
+
 ## Pasos
 
-1. Inventar una maquina 
-2. Controlar el mundo 
+1. Inventar una máquina.
+2. Controlar el mundo.
