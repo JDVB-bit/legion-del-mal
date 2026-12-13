@@ -1,7 +1,9 @@
 name: Acceso a la Fortaleza 🤟⛰️
 
-on: push
-
+on: 
+    workflow_dispatch:
+    
+        
 jobs:
   acceso-a-la-base:
     runs-on: ubuntu-latest
@@ -15,3 +17,20 @@ jobs:
           ls -la
           echo ""
           echo "⛷️ pero que paso? no hay archivos de la legion, parece que la fortaleza esta vacia"
+
+      - name: "Brainiac desbloquea la boveda"
+        uses: actions/checkout@v4
+        
+      - name: "Ahora si, vamos a ver los planes"
+        run: |
+          echo "Buscar los archivos de la legion"
+          echo ""
+          ls -la
+          echo "Funciona !!!"
+          echo ""
+          echo "Planes: "
+          ls planes/
+          echo "Villanos: "
+          ls villanos/
+          echo "Inteligencia: "
+          ls inteligencia/
