@@ -1,0 +1,13 @@
+name: Reclutamiento
+
+on: push
+
+jobs:
+    reporte-de-reclutamiento:
+        runs-on: ubuntu-latest
+        
+        steps:
+            - name: El agente se presenta
+              run: echo "Hola, soy el agente de reclutamiento y estoy listo para generar el reporte."
+
+        
