@@ -10,4 +10,15 @@ jobs:
             - name: El agente se presenta
               run: echo "Hola, soy el agente de reclutamiento y estoy listo para generar el reporte."
 
+            - name: Reporte de identidad
+              run: |
+                echo "Reporte de identidad"
+                echo "====================="
+                echo ""
+                echo "Nombre del agente: ${{ github.actor }}"
+                echo ""
+                echo "Contexto de GitHub"
+                echo "Repo: ${{ github.repository }}"
+                echo "Operacion ${{ github.sha}}"
+                echo "Metadata: ${{ toJson(github) }}"
         
