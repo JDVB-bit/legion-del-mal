@@ -1,0 +1,26 @@
+name: Comunicador de la legion
+
+on:
+  workflow_dispatch:
+    inputs:
+      villain: 
+        description: '¿Que villano quieres que se comunique con la legion?'
+        required: true
+        type: choice
+        options:
+          - "Lex Luthor"
+          - "Loki"
+          - "Ultron"
+          - "Magneto"
+
+
+jobs:
+  # This workflow contains a single job called "build"
+  transmitir-mensaje:
+    # The type of runner that the job will run on
+    runs-on: ubuntu-latest
+
+    # Steps represent a sequence of tasks that will be executed as part of the job
+    steps:
+      # Checks-out your repository under $GITHUB_WORKSPACE, so your job can access it
+      - uses: actions/checkout@v4 
