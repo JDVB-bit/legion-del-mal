@@ -11,6 +11,27 @@ on:
           - "Lex Luthor"
           - "Loki"
           - "Ultron"
+
+      cow_character: 
+        description: '¿Que personaje de vaca quieres que se use para el mensaje?'
+        required: true
+        type: choice
+        options:
+          - "armadillo"
+          - "banana"
+          - "cheese"
+          - "daemon"
+          - "dragon"
+          - "ghostbusters"
+          - "bearface"
+          - "meow"
+          - "milk"
+          - "moofasa"
+          - "moose"
+          - "raes"
+          - "satanic"
+          - "sheep"
+          - "tux"
           
       mensaje: 
         description: 'Mensaje para el consejo'
@@ -52,7 +73,7 @@ jobs:
           echo "De: ${{ inputs.villain }}"
           echo " "  
           echo "Fecha: $(date -u +"%d/%m/%Y %H:%M UTC")"
-          echo cowsay -f eyes "${{ inputs.mensaje }}"
+          echo cowsay -f "${{inputs.cow_character}}" "${{ inputs.mensaje }}"
           echo " "
           echo "Prioridad: ${{ inputs.prioridad }}"  
           echo "..."
