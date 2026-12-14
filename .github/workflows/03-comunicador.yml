@@ -17,21 +17,21 @@ on:
         required: true
         type: choice
         options:
-          - "armadillo"
-          - "banana"
-          - "cheese"
-          - "daemon"
-          - "dragon"
-          - "ghostbusters"
-          - "bearface"
-          - "meow"
-          - "milk"
-          - "moofasa"
-          - "moose"
-          - "raes"
-          - "satanic"
-          - "sheep"
-          - "tux"
+          - armadillo
+          - banana
+          - cheese
+          - daemon
+          - dragon
+          - ghostbusters
+          - bearface
+          - meow
+          - milk
+          - moofasa
+          - moose
+          - raes
+          - satanic
+          - sheep
+          - tux
           
       mensaje: 
         description: 'Mensaje para el consejo'
