@@ -16,7 +16,7 @@ jobs:
 
       - name: El consejo revisa los cambios
         run: |
-          chmod +x script/validar-planes.sh
+          chmod +x scripts/validar-planes.sh
           ./scripts/validar-planes.sh
 
       - name: Generar informe de calidad
