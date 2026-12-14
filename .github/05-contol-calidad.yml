@@ -1,4 +1,4 @@
-name: Control de Calidad 
+name: Control de Calidad
 
 on:
   push:
@@ -6,8 +6,8 @@ on:
   pull_request:
     branches: [ "main" ]
 
-jobs: 
-  revision-de-calidad: 
+jobs:
+  revision-de-calidad:
     runs-on: ubuntu-latest
 
     steps:
@@ -16,6 +16,7 @@ jobs:
 
       - name: El consejo revisa los cambios
         run: |
+          sed -i 's/\r$//' scripts/validar-planes.sh
           chmod +x scripts/validar-planes.sh
           ./scripts/validar-planes.sh
 
