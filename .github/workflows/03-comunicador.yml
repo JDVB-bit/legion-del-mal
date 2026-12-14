@@ -3,7 +3,7 @@ name: Comunicador de la legion
 on:
   workflow_dispatch:
     inputs:
-      villain: 
+      villain:
         description: '¿Que villano quieres que se comunique con la legion?'
         required: true
         type: choice
@@ -12,7 +12,7 @@ on:
           - "Loki"
           - "Ultron"
 
-      cow_character: 
+      cow_character:
         description: '¿Que personaje de vaca quieres que se use para el mensaje?'
         required: true
         type: choice
@@ -28,17 +28,17 @@ on:
           - milk
           - moofasa
           - moose
-          - raes
+          - ren
           - satanic
           - sheep
           - tux
-          
-      mensaje: 
+
+      mensaje:
         description: 'Mensaje para el consejo'
         required: true
         default: 'La mision ha sido completada con exito'
 
-      prioridad: 
+      prioridad:
         description: 'Nivel de prioridad del mensaje'
         required: true
         type: choice
@@ -47,23 +47,16 @@ on:
           - "Media"
           - "Baja"
 
-
-
 jobs:
-  # This workflow contains a single job called "build"
   transmitir-mensaje:
-    # The type of runner that the job will run on
     runs-on: ubuntu-latest
 
-    # Steps represent a sequence of tasks that will be executed as part of the job
     steps:
-
       - name: Instalar el transmisor de la legion
         run: |
           echo "Instalando el transmisor de la legion..."
-          sudo apt-get install -y cowsay
-      
-      
+          sudo apt-get update && sudo apt-get install -y cowsay
+
       - name: Imprimir inputs
         run: |
           echo "------------------------------"
@@ -71,10 +64,9 @@ jobs:
           echo "------------------------------"
           echo " "
           echo "De: ${{ inputs.villain }}"
-          echo " "  
-          echo "Fecha: $(date -u +"%d/%m/%Y %H:%M UTC")"
-          echo cowsay -f "${{inputs.cow_character}}" "${{ inputs.mensaje }}"
           echo " "
-          echo "Prioridad: ${{ inputs.prioridad }}"  
+          echo "Fecha: $(date -u +"%d/%m/%Y %H:%M UTC")"
+          cowsay -f "${{ inputs.cow_character }}" "${{ inputs.mensaje }}"
+          echo " "
+          echo "Prioridad: ${{ inputs.prioridad }}"
           echo "..."
-
