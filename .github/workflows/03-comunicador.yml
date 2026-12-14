@@ -36,11 +36,24 @@ jobs:
 
     # Steps represent a sequence of tasks that will be executed as part of the job
     steps:
+
+      - name: Instalar el transmisor de la legion
+        run: |
+          echo "Instalando el transmisor de la legion..."
+          sudo apt-get install -y cowsay
+      
+      
       - name: Imprimir inputs
         run: |
-          echo "Inputs: "
+          echo "------------------------------"
+          echo "  Comunicador de la Legion  "
+          echo "------------------------------"
           echo " "
-          echo "Villano: ${{ github.event.inputs.villain }}"
-          echo "Mensaje: ${{ github.event.inputs.mensaje }}"
-          echo "Prioridad: ${{ github.event.inputs.prioridad }}"  
+          echo "De: ${{ inputs.villain }}"
+          echo " "  
+          echo "Fecha: $(date -u +"%d/%m/%Y %H:%M UTC")"
+          echo cowsay -f eyes "${{ inputs.mensaje }}"
+          echo " "
+          echo "Prioridad: ${{ inputs.prioridad }}"  
+          echo "..."
 
